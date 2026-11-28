@@ -522,8 +522,8 @@ const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
   const errMsg     = $('#errMsg');
   const successEl  = $('#formSuccess');
 
-  // Backend API URL
-  const API_URL = 'http://localhost:5000/api/contact';
+  // Backend API URL - Production
+  const API_URL = 'https://portfolio-1-sn08.onrender.com/api/contact';
 
   function validate() {
     let valid = true;
